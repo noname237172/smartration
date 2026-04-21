@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>e-Ration Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">🇮🇳 e-Ration Portal</div>
+
+<div class="container">
+<h3>Login</h3>
+
+<input type="text" id="id" placeholder="Ration ID">
+<input type="password" id="pass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<button onclick="window.location='signup.html'">Sign Up</button>
+
+<p id="msg"></p>
+</div>
+
+<script>
+function login(){
+  if(id.value=="1001" && pass.value=="1234"){
+    localStorage.setItem("user","1001");
+    window.location="dashboard.html";
+  } else {
+    msg.innerText="Invalid Login";
+  }
+}
+</script>
+
+</body>
+</html>

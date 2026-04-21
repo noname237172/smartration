@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sign Up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">Sign Up</div>
+
+<div class="container">
+
+<input placeholder="New Ration ID">
+<button onclick="sendOTP()">Send OTP</button>
+
+<input id="otp" placeholder="Enter OTP">
+<button onclick="verify()">Verify OTP</button>
+
+<input placeholder="Create Password">
+<button onclick="alert('Account Created!')">Submit</button>
+
+</div>
+
+<script>
+let code;
+function sendOTP(){
+  code=Math.floor(1000+Math.random()*9000);
+  alert("OTP: "+code);
+}
+function verify(){
+  if(otp.value==code) alert("Verified");
+  else alert("Wrong OTP");
+}
+</script>
+
+</body>
+</html>
